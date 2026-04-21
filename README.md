@@ -31,4 +31,4 @@ Este proyecto implementa una arquitectura cliente-servidor basada en el protocol
     *   Al concluir, verás tu calificación final en la interfaz.
 
 ## Autor
-Edwin Sarango - Práctica Académica de Redes y Protocolos de Comunicación.
+Edwin Sarango - Práctica Aplicaciones Distribuidas.
